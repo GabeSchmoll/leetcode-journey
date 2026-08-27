@@ -43,8 +43,8 @@ class Solution(object):
         :rtype: List[int]
         """
         
-        obj = {}
+        compliments = {}
         for i in range(len(nums)):
-            if nums[i] in obj: 
-                return [i, obj[nums[i]]]   
-            obj[target - nums[i]] = i
+            if nums[i] in compliments: 
+                return [i, compliments[nums[i]]]   
+            compliments[target - nums[i]] = i
