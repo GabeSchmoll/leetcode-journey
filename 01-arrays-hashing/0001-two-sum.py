@@ -44,7 +44,9 @@ class Solution(object):
         """
         
         compliments = {}
+        # iterate through the list of numbers 
         for i in range(len(nums)):
             if nums[i] in compliments: 
+                # if the current number is in the compliments dictionary, return the indicies 
                 return [i, compliments[nums[i]]]   
             compliments[target - nums[i]] = i

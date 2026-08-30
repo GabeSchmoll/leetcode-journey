@@ -39,7 +39,9 @@ class Solution(object):
                 
         s = set()
 
+        # iterate through the list of numbers
         for num in nums:
+            # return true if the current number is already in the set
             if num in s:
                 return True
             s.add(num)

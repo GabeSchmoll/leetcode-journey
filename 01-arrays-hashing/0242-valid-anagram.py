@@ -36,7 +36,10 @@ class Solution(object):
         countS = {}
         countT = {}
 
+        # if the lengths are not equal it cannot be an anagram
         if len(s) != len(t): return False 
+        
+        # iterate through the strings and count the amount of each letter
         for letter in s:
             countS[letter] = countS.get(letter, 0) + 1
         for letter in t:
